@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08090d"><title>Hover Feels Illegal — Cinematic Cards</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <p class="eyebrow">INTERACTIVE UI EXPERIMENT</p>
+    <h1>This Hover Feels <span>Illegal</span> 🔥</h1>
+    <p class="sub">Move your pointer across the cards. Watch the focus shift.</p>
+    <div class="mode-switch" role="group" aria-label="Card style">
+      <button class="mode active" data-mode="basic">Basic</button>
+      <button class="mode" data-mode="premium">Premium</button>
+    </div>
+  </header>
+  <section class="showcase" aria-label="Character cards">
+    <div class="card-group" id="cardGroup">
+      <article class="squad-card is-active" tabindex="0" aria-label="Deadshot">
+        <img class="poster" src="assets/deadshot.jpg" alt="Deadshot poster crop">
+        <div class="shade"></div><div class="content"><span class="index">01 / MARKSMAN</span><h2>Deadshot</h2><p>Precision is personal.</p></div>
+      </article>
+      <article class="squad-card" tabindex="0" aria-label="Harley Quinn">
+        <img class="poster" src="assets/harley-quinn.jpg" alt="Harley Quinn poster crop">
+        <div class="shade"></div><div class="content"><span class="index">02 / CHAOS</span><h2>Harley Quinn</h2><p>Beautifully unpredictable.</p></div>
+      </article>
+      <article class="squad-card" tabindex="0" aria-label="Joker">
+        <img class="poster" src="assets/joker.jpg" alt="Joker poster crop">
+        <div class="shade"></div><div class="content"><span class="index">03 / ANARCHY</span><h2>Joker</h2><p>Why so serious?</p></div>
+      </article>
+    </div>
+    <p class="hint">HOVER OR FOCUS A CARD <span>✦</span></p>
+  </section>
+  <footer>BUILT WITH HTML · CSS · JAVASCRIPT</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
